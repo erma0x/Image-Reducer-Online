@@ -1,0 +1,148 @@
+/* Image Squeeze - CSS Styles */
+
+/* General Body Styles */
+body {
+    background: linear-gradient(135deg, #6dd5ed 0%, #2193b0 50%, #28a745 100%);
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Card Container */
+.card {
+    max-width: 35vw;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* Logo */
+.logo {
+    width: 360px;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+/* File Upload Area */
+.file-upload-area {
+    border: 2px dashed #007bff;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    font-size: 16px;
+    color: #007bff;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.file-upload-area:hover {
+    background-color: #e9ecef;
+    border-color: #0056b3;
+}
+
+.file-upload-area.dragover {
+    background-color: #d1e7dd;
+    border-color: #28a745;
+    color: #28a745;
+}
+
+.file-input {
+    display: none;
+}
+
+/* Preview Container */
+.preview-container {
+    margin-top: 20px;
+    display: none;
+}
+
+.preview-container img {
+    max-width: 150px;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Progress Bar Custom Styles */
+.progress-container {
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    background-color: #007bff !important;
+    color: white !important;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.range-input {
+    margin-top: -23px;
+    cursor: pointer;
+}
+
+.range-input::-webkit-slider-thumb {
+    cursor: pointer;
+}
+
+.range-input::-moz-range-thumb {
+    cursor: pointer;
+}
+
+/* Button Styles */
+#squeeze {
+    font-weight: 600;
+    padding: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+#squeeze:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 8px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .card {
+        max-width: 99vw;
+        margin: 10px;
+    }
+    
+    .logo {
+        width: 200px;
+    }
+    
+    .file-upload-area {
+        padding: 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .logo {
+        width: 150px;
+    }
+    
+    .row.mb-3 .col-md-6 {
+        margin-bottom: 15px;
+    }
+}
